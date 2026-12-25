@@ -1,0 +1,44 @@
+{
+  "style_id": "T003",
+  "slug": "kinetic_lattice_drift",
+  "title": "Kinetic Orbital Lattice in Electric Indigo Void",
+  "palette_mode": 2,
+  "keywords": [
+    "kinetic",
+    "lattice",
+    "orbital",
+    "indigo",
+    "neon",
+    "sphere",
+    "rings",
+    "minimalist",
+    "cyber",
+    "motion",
+    "clean"
+  ],
+  "look_recipe": "Nested counter-rotating metallic gyroscopic rings around a glowing core hovering above a dark mirrored grid floor with crisp cyan-violet rim highlights and smooth orbital sweep.",
+  "audio_recipe": "Crisp polyrhythmic pentatonic synth pluck arpeggio with stereo pan motion synced to gyroscopic rotation.",
+  "source_file": "kernels/teleion_prism_cinema.cpp",
+  "entry_points": {
+    "geometry": "scene_sdf(Vec3 p, float t, int mode)",
+    "material_lighting": "shade_hit(Vec3 ro, Vec3 rd, float dist, int mat, float t, int mode)",
+    "camera_motion": "compute_camera(float u, int mode)",
+    "audio_score": "synthesize_stereo_wav(const std::string& path, float duration_sec, int sample_rate, int mode)"
+  },
+  "cut": {
+    "shots": [
+      {
+        "shot_id": "01a",
+        "t_start_frac": 0.0,
+        "t_end_frac": 0.5,
+        "motion_beat": "gyro_lock_spinup"
+      },
+      {
+        "shot_id": "02b",
+        "t_start_frac": 0.5,
+        "t_end_frac": 1.0,
+        "motion_beat": "high_elevation_reveal"
+      }
+    ]
+  }
+}

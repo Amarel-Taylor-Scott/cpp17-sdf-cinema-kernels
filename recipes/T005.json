@@ -1,0 +1,26 @@
+{
+  "style_id": "T005",
+  "slug": "solar_pendulum_field",
+  "title": "Solar Pendulum Field",
+  "palette_mode": 4,
+  "look_recipe": "Harmonic 5x5 wave of suspended brushed-gold metallic spheres oscillating in traveling phase ripple beneath an orbiting solar halo, swept by a warm sunset crane arc with crisp soft ground shadows.",
+  "keywords": [
+    "pendulum",
+    "spheres",
+    "wave",
+    "harmonic",
+    "solar",
+    "sunset",
+    "gold",
+    "metallic",
+    "crane",
+    "kinetic",
+    "field"
+  ],
+  "source_file": "kernels/teleion_prism_cinema.cpp",
+  "entry_points": [
+    "scene_sdf(mode=4)",
+    "compute_camera(mode=4)",
+    "synthesize_stereo_wav(mode=4)"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "style_id": "T006",
+  "slug": "helix_crystal_spire",
+  "title": "Helix Crystal Spire",
+  "palette_mode": 5,
+  "look_recipe": "Twin counter-rotating crystalline double-helix bead strands climbing around a luminous cyan plasma spire under deep sapphire aurora atmosphere, tracked by an ascending spiral orbital camera.",
+  "keywords": [
+    "helix",
+    "crystal",
+    "spire",
+    "spiral",
+    "aurora",
+    "sapphire",
+    "cyan",
+    "plasma",
+    "strand",
+    "vertical",
+    "ascent"
+  ],
+  "source_file": "kernels/teleion_prism_cinema.cpp",
+  "entry_points": [
+    "scene_sdf(mode=5)",
+    "compute_camera(mode=5)",
+    "synthesize_stereo_wav(mode=5)"
+  ]
+}

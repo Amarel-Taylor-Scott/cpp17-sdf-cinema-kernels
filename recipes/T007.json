@@ -1,0 +1,27 @@
+{
+  "style_id": "T007",
+  "slug": "aurora_wave_bridge",
+  "title": "Aurora Wave Bridge",
+  "palette_mode": 6,
+  "look_recipe": "Curved architectural suspension-rib ribbon bridge arcing over calm midnight water with sequential glowing emerald-cyan pylons and undulating emerald-violet aurora curtains reflected in the surface below.",
+  "keywords": [
+    "aurora",
+    "bridge",
+    "arch",
+    "ribbons",
+    "pylons",
+    "emerald",
+    "violet",
+    "midnight",
+    "water",
+    "reflection",
+    "dolly"
+  ],
+  "source_file": "kernels/teleion_prism_cinema.cpp",
+  "entry_points": [
+    "scene_sdf(mode=6)",
+    "sky_color(mode=6)",
+    "compute_camera(mode=6)",
+    "synthesize_stereo_wav(mode=6)"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "style_id": "T001",
+  "slug": "orbital_prism_ripple",
+  "title": "Orbital Glass Prism Over Rippled Basalt Dawn",
+  "palette_mode": 0,
+  "keywords": [
+    "glass",
+    "prism",
+    "orbital",
+    "ripple",
+    "water",
+    "reflection",
+    "dawn",
+    "gold",
+    "cyan",
+    "refraction",
+    "specular"
+  ],
+  "look_recipe": "Suspended faceted octahedron prism slowly rotating above dark concentric water ripples under a warm-amber to deep-teal dawn gradient, with Fresnel specular glints, soft raymarched shadows, and an accelerating low-angle dolly orbit.",
+  "audio_recipe": "Synchronized 48 kHz stereo ambient fifth-chord pad with crystalline bell harmonics phase-locked to prism facet turns and gentle stereo shimmer.",
+  "source_file": "kernels/teleion_prism_cinema.cpp",
+  "entry_points": {
+    "geometry": "scene_sdf(Vec3 p, float t, int mode)",
+    "material_lighting": "shade_hit(Vec3 ro, Vec3 rd, float dist, int mat, float t, int mode)",
+    "camera_motion": "compute_camera(float u, int mode)",
+    "audio_score": "synthesize_stereo_wav(const std::string& path, float duration_sec, int sample_rate, int mode)"
+  },
+  "cut": {
+    "shots": [
+      {
+        "shot_id": "01a",
+        "t_start_frac": 0.0,
+        "t_end_frac": 0.55,
+        "motion_beat": "low_approach_reflection_lock"
+      },
+      {
+        "shot_id": "02b",
+        "t_start_frac": 0.55,
+        "t_end_frac": 1.0,
+        "motion_beat": "orbit_crest_chromatic_flare"
+      }
+    ]
+  }
+}

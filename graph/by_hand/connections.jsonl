@@ -1,0 +1,6 @@
+{"from": "github:Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/kernels/teleion_prism_cinema.cpp", "to": "github:Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels", "kind": "belongs_to", "strength": 100, "how": "by hand"}
+{"from": "github:Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/kernels/teleion_epic_cinema.cpp", "to": "github:Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels", "kind": "belongs_to", "strength": 100, "how": "by hand"}
+{"from": "github:Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/kernels/teleion_odyssey_cinema.cpp", "to": "github:Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels", "kind": "belongs_to", "strength": 100, "how": "by hand"}
+{"from": "github:Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/kernels/teleion_hybrid_cinema.cpp", "to": "github:Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels", "kind": "belongs_to", "strength": 100, "how": "by hand"}
+{"from": "github:Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/kernels/teleion_vertical_editorial.cpp", "to": "github:Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels", "kind": "belongs_to", "strength": 100, "how": "by hand"}
+{"from": "github:Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/Makefile", "to": "github:Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels", "kind": "belongs_to", "strength": 100, "how": "by hand"}

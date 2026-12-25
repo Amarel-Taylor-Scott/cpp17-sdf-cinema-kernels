@@ -1,0 +1,6 @@
+# Third-Party Notices and Clean-Room Boundary
+
+- This repository (`cpp17-sdf-cinema-kernels`) contains five clean-room C++17 SDF procedural raymarching and stereo WAV synthesis kernels (`kernels/teleion_prism_cinema.cpp`, `kernels/teleion_epic_cinema.cpp`, `kernels/teleion_odyssey_cinema.cpp`, `kernels/teleion_hybrid_cinema.cpp`, `kernels/teleion_vertical_editorial.cpp`) and eight declarative JSON style recipes (`recipes/T001.json` through `recipes/T008.json`).
+- All source code, signed distance fields, lighting models, camera trajectories, procedural audio synthesis, and JSON style recipes in this repository are original MIT-licensed implementations with zero copied upstream source code, scenes, shaders, or renders.
+- Architectural workflow inspiration (catalog-driven style recipes, motion-beat contact-sheet proofing before full encode, and multi-shot declarative cut assembly) references [`petergpt/cpp-3d-styles`](https://github.com/petergpt/cpp-3d-styles) under the MIT License (Copyright (c) 2026 Peter Kovarik).
+- Any upstream optional media assets (such as external WWDC footage excluded from upstream MIT licensing) are never used, referenced, or redistributed in this repository.

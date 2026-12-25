@@ -1,0 +1,26 @@
+{
+  "style_id": "T008",
+  "slug": "orbital_clockwork_orrery",
+  "title": "Orbital Clockwork Orrery",
+  "palette_mode": 7,
+  "look_recipe": "Machined brass celestial clockwork orrery with three counter-tilted nested orbital rings, orbiting metallic planets, and a luminous accent moon revolving around a pulsing central golden star over a reflective twilight grid.",
+  "keywords": [
+    "orrery",
+    "clockwork",
+    "brass",
+    "planets",
+    "rings",
+    "celestial",
+    "solar",
+    "orbit",
+    "astronomy",
+    "gold",
+    "twilight"
+  ],
+  "source_file": "kernels/teleion_prism_cinema.cpp",
+  "entry_points": [
+    "scene_sdf(mode=7)",
+    "compute_camera(mode=7)",
+    "synthesize_stereo_wav(mode=7)"
+  ]
+}

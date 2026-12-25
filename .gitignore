@@ -1,0 +1,8 @@
+build/
+__pycache__/
+.pytest_cache/
+*.o
+*.ppm
+*.wav
+*.mp4
+.DS_Store

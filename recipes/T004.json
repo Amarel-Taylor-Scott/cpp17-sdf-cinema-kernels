@@ -1,0 +1,26 @@
+{
+  "style_id": "T004",
+  "slug": "caustic_arch_corridor",
+  "title": "Caustic Arch Corridor",
+  "palette_mode": 3,
+  "look_recipe": "Infinite repeating stone-and-glass vaulted arch colonnade gliding forward over mirror-calm turquoise caustic water, lit by suspended pulsing gold lantern spheres and an emerald-amber vanishing horizon.",
+  "keywords": [
+    "arch",
+    "corridor",
+    "colonnade",
+    "caustic",
+    "water",
+    "gold",
+    "lantern",
+    "emerald",
+    "vault",
+    "architecture",
+    "glide"
+  ],
+  "source_file": "kernels/teleion_prism_cinema.cpp",
+  "entry_points": [
+    "scene_sdf(mode=3)",
+    "compute_camera(mode=3)",
+    "synthesize_stereo_wav(mode=3)"
+  ]
+}

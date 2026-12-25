@@ -1,0 +1,44 @@
+{
+  "style_id": "T002",
+  "slug": "monolith_fog_beacon",
+  "title": "Brutalist Monolith Ring in Copper Volumetric Mist",
+  "palette_mode": 1,
+  "keywords": [
+    "monolith",
+    "brutalist",
+    "fog",
+    "mist",
+    "copper",
+    "ring",
+    "beacon",
+    "architectural",
+    "volumetric",
+    "silhouette",
+    "dusk"
+  ],
+  "look_recipe": "Monumental bevelled vertical slab framed by a slow-tilting luminous torus ring above mist-veiled ripples, lit by a sweeping copper rim key and slate atmospheric depth haze.",
+  "audio_recipe": "Deep sub-bass drone with slow copper-brass resonant filter sweep and spaced rhythmic pulse ticks.",
+  "source_file": "kernels/teleion_prism_cinema.cpp",
+  "entry_points": {
+    "geometry": "scene_sdf(Vec3 p, float t, int mode)",
+    "material_lighting": "shade_hit(Vec3 ro, Vec3 rd, float dist, int mat, float t, int mode)",
+    "camera_motion": "compute_camera(float u, int mode)",
+    "audio_score": "synthesize_stereo_wav(const std::string& path, float duration_sec, int sample_rate, int mode)"
+  },
+  "cut": {
+    "shots": [
+      {
+        "shot_id": "01a",
+        "t_start_frac": 0.0,
+        "t_end_frac": 0.6,
+        "motion_beat": "silhouette_emerge_through_mist"
+      },
+      {
+        "shot_id": "02b",
+        "t_start_frac": 0.6,
+        "t_end_frac": 1.0,
+        "motion_beat": "beacon_ring_alignment"
+      }
+    ]
+  }
+}

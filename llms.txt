@@ -1,0 +1,33 @@
+# cpp17-sdf-cinema-kernels
+
+> Zero-dependency C++17 signed-distance-field (SDF) raymarching and procedural stereo WAV synthesis kernels with declarative JSON style recipes.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [Why This Exists](https://github.com/Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/blob/main/README.md#why-this-exists): Procedural video pipelines often pull in gigabytes of GPU drivers, headless browser stacks, or proprietary runtime dependencies just to produce deterministic synthetic motion
+- [Included C++17 Kernels](https://github.com/Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/blob/main/README.md#included-c17-kernels): All five kernels live under kernels/ and rely exclusively on the C++17 standard library (algorithm, cmath, cstdint, cstdio, cstdlib, fstream, iostream, sstream, string, vector)
+- [Declarative Style Recipes (T001 to T008)](https://github.com/Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/blob/main/README.md#declarative-style-recipes-t001-to-t008): Eight JSON recipes under recipes/ map directly onto --style-mode 0..7 in kernels/teleion_prism_cinema.cpp, documenting keywords, visual look parameters, entry points, and optional
+- [Measured Compile and Smoke-Render Benchmarks](https://github.com/Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/blob/main/README.md#measured-compile-and-smoke-render-benchmarks): Measured locally on an 11th Gen Intel Core i7-11700 @ 2.50 GHz (16 logical cores, CPU only, no GPU) using g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0.
+- [Running Tests](https://github.com/Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/blob/main/README.md#running-tests): The test suite in tests/test_kernels.py verifies: Pure C++17 standard library header discipline across all five kernels.
+- [Repository Layout](https://github.com/Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/blob/main/README.md#repository-layout): kernels/: Five standalone C++17 SDF raymarching and stereo WAV synthesis kernels; recipes/: Eight declarative JSON style recipes (T001.json through T008.json);
+
+## Parts
+
+- [teleion_prism_cinema.cpp](https://github.com/Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/blob/main/kernels/teleion_prism_cinema.cpp): Zero-dependency C++17 SDF raymarcher and 48 kHz stereo WAV synthesizer implementing eight selectable procedural styles (modes 0 to 7, matching recipes T001 to T008) with proof,
+- [teleion_epic_cinema.cpp](https://github.com/Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/blob/main/kernels/teleion_epic_cinema.cpp): Zero-dependency C++17 12-shot, 4-act widescreen procedural SDF cinema engine with 5-tap analytical ambient occlusion, 3-octave FBM terrain and clouds, cross-dissolves, and 4-act
+- [teleion_odyssey_cinema.cpp](https://github.com/Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/blob/main/kernels/teleion_odyssey_cinema.cpp): Zero-dependency C++17 16-shot architectural and cosmic SDF odyssey renderer with selective shot-list CLI filtering, recursive 3D Menger vault geometry, planetary ring shaders, and
+- [teleion_hybrid_cinema.cpp](https://github.com/Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/blob/main/kernels/teleion_hybrid_cinema.cpp): Zero-dependency C++17 12-shot PBR SDF renderer supporting both standalone procedural 3D worlds and optional PPM photo-plate 2.5D depth-parallax and image-based lighting
+- [teleion_vertical_editorial.cpp](https://github.com/Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/blob/main/kernels/teleion_vertical_editorial.cpp): Zero-dependency C++17 16-shot 9:16 vertical PBR SDF engine with procedural fallback worlds, optional hook and scene PPM plate compositing, frame-0 hook proofing, and 48 kHz stereo
+
+## Data and settings
+
+- [Makefile](https://github.com/Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/blob/main/Makefile): GNU Make build specification compiling all five C++17 SDF cinema kernels with g++ -O2 -std=c++17 -Wall (with OpenMP enabled by default and optional pure single-threaded mode via
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/cpp17-sdf-cinema-kernels/blob/main/graph/connections.jsonl): what belongs to what
